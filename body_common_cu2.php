@@ -1,0 +1,1 @@
+<img src="./img_surface2.jpg" draggable="false" width="100%"  height="auto">
